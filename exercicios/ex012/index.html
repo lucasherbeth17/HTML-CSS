@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos em HTML5</title>
+</head>
+<body>
+    <h1>Inserindo vídeos hospedados localmente</h1>
+    <p>Este vídeo está hospedado localmente no seu computador.</p>
+    <video src="midias/meu-video.mp4" width="500" controls></video> <!--Forma simples, melhor a de baixo-->
+    <video width="500" poster="imagens/limoes-capa.png" controls autoplay loop>
+        <source src="midias/meu-video.mp4" type="video/mp4">
+        <source src="midias/meu-video.m4v"
+        type="video/m4v">
+        <source src="midias/meu-video.ogv" type="video/ogg">
+        <source src="midias/meu-video.webm" type="video/webm">
+        <p>Seu navegador não suporta o elemento video.</p>
+    </video>
+    <h1>Inserindo vídeos hospedados de sites externos</h1>
+    <p>Este vídeo está hospedado no YouTube.</p>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/OzUnqQk4eOg?si=-0s9Rv5n2ONJlVOa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p>Este vídeo está hospedado no Vimeo.</p>
+    <iframe src="https://player.vimeo.com/video/267490452?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" width="560" height="315" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="Character Animation Reel"></iframe>
+</body>
+</html>

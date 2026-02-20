@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Responsividade</title>
+    <style>
+        body {
+            background-color: grey;
+        }
+        main {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+
+            min-width: 280px;
+            max-width: 800px; /* Define o maximo e o minimo da caixa pra ela se adaptar ao tamanho da tela e o margin ta fazendo ele ficar no meio */
+            margin: auto;
+        }
+
+        img {
+            width: 100%; /* Para adaptar a imagem a tela */
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Testando a Responsividade</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Distinctio praesentium ex officiis hic facere alias, dolorum ut repellat nesciunt suscipit illum, quia, eaque itaque accusamus vitae pariatur enim quos nisi! Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae deserunt quaerat laudantium tenetur, quia dolorem exercitationem quasi numquam dolorum. Tempora dicta labore placeat modi illum nostrum animi nisi quas aut. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum fugiat animi exercitationem similique tempore! Cupiditate debitis repellendus adipisci ex. Provident quam ipsa tempora maxime et accusamus voluptates reprehenderit eligendi quae!</p>
+        <picture>
+            <source media="(max-width: 600px)" srcset="imagens/irina-blok-pq.jpg">
+            <img src="imagens/irina-blok.jpg" alt="Irina Blok">
+        </picture>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Distinctio praesentium ex officiis hic facere alias, dolorum ut repellat nesciunt suscipit illum, quia, eaque itaque accusamus vitae pariatur enim quos nisi! Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae deserunt quaerat laudantium tenetur, quia dolorem exercitationem quasi numquam dolorum. Tempora dicta labore placeat modi illum nostrum animi nisi quas aut. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum fugiat animi exercitationem similique tempore! Cupiditate debitis repellendus adipisci ex. Provident quam ipsa tempora maxime et accusamus voluptates reprehenderit eligendi quae!</p>
+    </main>
+</body>
+</html>

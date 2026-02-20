@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fontes em CSS</title>
+    <style>
+        body {
+            font-family: 'Work Sans',Arial, Helvetica, sans-serif;
+            /* 
+            Medidas Absolutas: cm, mm, in, px, pt, pc
+            Medidas Relativas: em, ex, rem, vw, vh, %
+            Prioritarias no font-size segundo a W3C: px e em
+            16px = 1em (valor padrão do font-size)
+            Se colocar 2em o valor do font-size será 32px (2 x 16px)
+            */
+            font-size: 16px; /* 16px é o valor padrão do font-size */
+            font-weight: normal; /* normal, bold, bolder, lighter, 100 a 900 */
+            font-style: normal; /* normal, italic, oblique */
+            text-decoration: none; /* none, underline, overline, line-through */
+        }
+
+        h1 {
+            font: italic bolder 3em 'Work Sans', sans-serif;
+            /* font: [font-style] [font-weight] [font-size] [font-family]
+            font-family: 'Work Sans', sans-serif; 
+            font-weight: bolder;
+            font-size: 3em;
+            font-style: italic;
+            */
+        }
+    </style>
+</head>
+<body>
+    <h1>Trabalhando com Fontes</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, doloribus cumque deserunt dignissimos illum rem in? Est ratione quibusdam architecto, obcaecati placeat sint. Doloremque dolor suscipit molestiae, vel quo facilis?Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis consectetur quasi praesentium asperiores a libero quas facilis aliquam, cumque doloremque aut dolorum minima quis non assumenda! Accusantium voluptatibus libero expedita. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aspernatur, animi corrupti! Velit voluptatem, at ipsum est optio dolore, provident, deserunt quibusdam non alias adipisci. Cum cumque blanditiis voluptates culpa repudiandae!</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magnam iste qui nesciunt corporis eveniet autem deserunt illo? Asperiores commodi hic molestiae odio! Esse deleniti vitae porro, repudiandae quod consequuntur impedit!</p>
+    <h2>Subtítulo do exercício</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit iusto minima illo odit eum voluptates esse nobis excepturi fuga atque quo explicabo dignissimos, repudiandae consequatur quibusdam, odio similique ratione eligendi.</p>
+</body>
+</html>
